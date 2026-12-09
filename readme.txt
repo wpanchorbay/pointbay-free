@@ -4,7 +4,7 @@ Tags: woocommerce, loyalty, rewards, points, referral
 Requires at least: 6.8
 Tested up to: 7.1
 Requires PHP: 7.0
-Stable tag: 1.1.1
+Stable tag: 1.1.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -122,6 +122,9 @@ The plugin sets one cookie, `pointbay_ref`, and only when the referral feature i
 
 == Changelog ==
 
+= 1.1.2 =
+*   Compatibility update for WordPress 7.2.
+
 = 1.1.1 =
 *   Added a dismissible Black Friday deals notice from WPAnchorBay for administrators, on the Plugins screen and PointBay's own admin and settings pages, through 20 December 2026. Closing it hides it for a few days, and it comes back on a few key sale dates, such as just before Black Friday and Cyber Monday.
 
@@ -161,6 +164,9 @@ The plugin sets one cookie, `pointbay_ref`, and only when the referral feature i
 *   Initial release.
 
 == Upgrade Notice ==
+
+= 1.1.2 =
+Compatibility update for WordPress 7.2. No changes to points, referrals or checkout.
 
 = 1.1.1 =
 Adds a dismissible Black Friday notice for administrators on the Plugins and PointBay screens, through 20 December 2026. No changes to points, referrals or checkout.
